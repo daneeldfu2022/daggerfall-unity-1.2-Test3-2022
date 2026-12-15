@@ -1347,6 +1347,5 @@ namespace DaggerfallWorkshop
             public float2 scale;
             public float3 localPosition;
         }
-
     }
 }

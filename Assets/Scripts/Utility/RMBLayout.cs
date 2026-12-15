@@ -257,12 +257,11 @@ namespace DaggerfallWorkshop.Utility
                     // Add billboard to batch or standalone
                     if (billboardBatch != null)
                     {
-                        //billboardBatch.AddItem(scenery.TextureRecord, billboardPosition);
                         basicItems.Add(new DaggerfallBillboardBatch.BasicInfo
                         {
                             textureRecord = scenery.TextureRecord,
                             localPosition = new Unity.Mathematics.float3(billboardPosition.x, billboardPosition.y, billboardPosition.z)
-                        });						
+                        });
                     }
                     else
                     {
@@ -315,7 +314,6 @@ namespace DaggerfallWorkshop.Utility
                     // Add billboard to batch or standalone
                     if (billboardBatch != null)
                     {
-                        //billboardBatch.AddItem(obj.TextureRecord, billboardPosition);
                          basicItems.Add(new DaggerfallBillboardBatch.BasicInfo
                         {
                             textureRecord = obj.TextureRecord,
@@ -1035,7 +1033,6 @@ namespace DaggerfallWorkshop.Utility
             // Only a single variant of Bulletin Board model known
             return modelID == BulletinBoardModelID;
         }
-
 
         #endregion
     }
