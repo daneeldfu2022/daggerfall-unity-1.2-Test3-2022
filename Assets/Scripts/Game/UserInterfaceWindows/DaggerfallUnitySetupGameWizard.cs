@@ -531,9 +531,9 @@ namespace DaggerfallWorkshop.Game.UserInterfaceWindows
             float x = 8;
             optionPos = 60;
             alwayShowOptions = AddOption(x, "alwayShowOptions", DaggerfallUnity.Settings.ShowOptionsAtStart);
-			optionPos = 70;
-			vSync = AddSlider(x, "vsync", "vSyncInfo", DaggerfallUnity.Settings.VSyncRate, TextManager.Instance.GetLocalizedTextList("vSyncValues", TextCollections.TextSettings));
-			optionPos = 84;
+            optionPos = 70;
+            vSync = AddSlider(x, "vsync", "vSyncInfo", DaggerfallUnity.Settings.VSyncRate, TextManager.Instance.GetLocalizedTextList("vSyncValues", TextCollections.TextSettings));
+            optionPos = 84;
             swapHealthAndFatigue = AddOption(x, "swapHealthAndFatigue", DaggerfallUnity.Settings.SwapHealthAndFatigueColors);
             invertMouseVertical = AddOption(x, "invertMouseVertical", DaggerfallUnity.Settings.InvertMouseVertical);
             mouseSmoothing = AddSlider(x, "mouseSmoothing", "mouseSmoothingInfo", SettingsManager.GetMouseLookSmoothingStrength(DaggerfallUnity.Settings.MouseLookSmoothingFactor), TextManager.Instance.GetLocalizedTextList("mouseLookSmoothingStrengths", TextCollections.TextSettings));

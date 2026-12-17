@@ -236,13 +236,13 @@ namespace DaggerfallWorkshop.Game.Utility
             GameManager.UpdateShadowResolution();
 
             // VSync settings
-			// Old setting for compatibility with DFU 1.1.1 settings
+            // Old setting for compatibility with DFU 1.1.1 settings
             if (DaggerfallUnity.Settings.VSync)
                 QualitySettings.vSyncCount = 1;
             else
                 QualitySettings.vSyncCount = 0;
-			// New setting VSyncRate (from No sync to FR/4)
-			QualitySettings.vSyncCount = DaggerfallUnity.Settings.VSyncRate;
+            // New setting VSyncRate (from No sync to FR/4)
+            QualitySettings.vSyncCount = DaggerfallUnity.Settings.VSyncRate;
             // Target frame rate settings
             // Does nothing if VSync enabled
             // Default is 0 but anything below 30 is ignored and treated as disabled
